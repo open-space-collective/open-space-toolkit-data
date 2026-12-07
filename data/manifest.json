@@ -3,8 +3,8 @@
         "path": "",
         "filenames": "manifest.json",
         "file_meta": "This file. Entry tracks the expected manifest update time on the github so that local OSTk can make smarter pulling decisions.",
-        "last_update": "2026-12-07T16:23:01.378206",
-        "next_update_check": "2026-12-07T22:23:01.378223",
+        "last_update": "2026-12-07T23:21:13.144943",
+        "next_update_check": "2026-12-08T05:21:13.144964",
         "check_frequency": "6 hours"
     },
     "space-weather-CSSI": {
@@ -15,8 +15,8 @@
                 "url": "https://celestrak.org/SpaceData/SW-Last5Years.csv"
             }
         ],
-        "last_update": "2026-12-07T16:23:01.378047",
-        "next_update_check": "2026-12-07T22:23:01.378126",
+        "last_update": "2026-12-07T23:21:12.350817",
+        "next_update_check": "2026-12-08T05:21:12.350905",
         "check_frequency": "6 hours"
     },
     "bulletin-A": {
@@ -32,7 +32,7 @@
             }
         ],
         "last_update": "2026-12-04T15:22:29.111281",
-        "next_update_check": "2026-12-07T21:21:24.460726",
+        "next_update_check": "2026-12-08T23:21:13.144800",
         "check_frequency": "1 day"
     },
     "finals-2000A": {
