@@ -3,8 +3,8 @@
         "path": "",
         "filenames": "manifest.json",
         "file_meta": "This file. Entry tracks the expected manifest update time on the github so that local OSTk can make smarter pulling decisions.",
-        "last_update": "2026-12-17T16:22:16.375437",
-        "next_update_check": "2026-12-17T22:22:16.375459",
+        "last_update": "2026-12-17T23:22:04.636130",
+        "next_update_check": "2026-12-18T05:22:04.636151",
         "check_frequency": "6 hours"
     },
     "space-weather-CSSI": {
@@ -15,8 +15,8 @@
                 "url": "https://celestrak.org/SpaceData/SW-Last5Years.csv"
             }
         ],
-        "last_update": "2026-12-17T16:22:16.375236",
-        "next_update_check": "2026-12-17T22:22:16.375320",
+        "last_update": "2026-12-17T23:22:01.350202",
+        "next_update_check": "2026-12-18T05:22:01.350271",
         "check_frequency": "6 hours"
     },
     "bulletin-A": {
@@ -31,8 +31,8 @@
                 "meta_": "not updated as often"
             }
         ],
-        "last_update": "2026-12-11T07:26:33.287262",
-        "next_update_check": "2026-12-17T21:21:06.534313",
+        "last_update": "2026-12-17T23:22:02.265401",
+        "next_update_check": "2026-12-18T23:22:02.265464",
         "check_frequency": "1 day"
     },
     "finals-2000A": {
@@ -47,8 +47,8 @@
                 "meta_": "not updated as often"
             }
         ],
-        "last_update": "2026-12-10T17:24:59.530550",
-        "next_update_check": "2026-12-17T17:24:59.530616",
+        "last_update": "2026-12-17T23:22:04.635965",
+        "next_update_check": "2026-12-24T23:22:04.636026",
         "check_frequency": "1 week"
     },
     "earth-gravity-EGM84": {
