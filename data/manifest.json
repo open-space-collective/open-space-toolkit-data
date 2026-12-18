@@ -3,8 +3,8 @@
         "path": "",
         "filenames": "manifest.json",
         "file_meta": "This file. Entry tracks the expected manifest update time on the github so that local OSTk can make smarter pulling decisions.",
-        "last_update": "2026-12-18T06:28:48.140418",
-        "next_update_check": "2026-12-18T12:28:48.140448",
+        "last_update": "2026-12-18T14:22:18.949589",
+        "next_update_check": "2026-12-18T20:22:18.949606",
         "check_frequency": "6 hours"
     },
     "space-weather-CSSI": {
@@ -15,8 +15,8 @@
                 "url": "https://celestrak.org/SpaceData/SW-Last5Years.csv"
             }
         ],
-        "last_update": "2026-12-18T06:28:48.140153",
-        "next_update_check": "2026-12-18T12:28:48.140236",
+        "last_update": "2026-12-18T14:22:18.476809",
+        "next_update_check": "2026-12-18T20:22:18.476868",
         "check_frequency": "6 hours"
     },
     "bulletin-A": {
@@ -288,8 +288,8 @@
                 "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/earth_latest_high_prec.bpc"
             }
         ],
-        "last_update": "2026-12-15T10:26:14.797140",
-        "next_update_check": "2026-12-18T10:26:14.797216",
+        "last_update": "2026-12-18T14:22:18.949472",
+        "next_update_check": "2026-12-21T14:22:18.949542",
         "check_frequency": "3 days"
     },
     "earth_assoc_itrf93.tf": {
